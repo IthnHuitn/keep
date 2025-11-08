@@ -24,39 +24,26 @@
 
 ### Задание 1
 
-`Приведите ответ в свободной форме........`
-
-1. `Заполните здесь этапы выполнения, если требуется ....`
-2. `Заполните здесь этапы выполнения, если требуется ....`
-3. `Заполните здесь этапы выполнения, если требуется ....`
-4. `Заполните здесь этапы выполнения, если требуется ....`
-5. `Заполните здесь этапы выполнения, если требуется ....`
-6. 
-
-```
-Поле для вставки кода...
-....
-....
-....
-....
-```
-
-`При необходимости прикрепитe сюда скриншоты
-![Название скриншота 1](ссылка на скриншот 1)`
 
 
----
+1. ![Задание1](https://github.com/IthnHuitn/keep/blob/main/Задание1-1.jpg)
+2. Файл схемы:
+3. https://drive.google.com/file/d/1wnHW6CQ-IWMSlcczAVBENNdRDNSweTYO/view?usp=sharing
+
 
 ### Задание 2
 
-`Приведите ответ в свободной форме........`
 
-1. `Заполните здесь этапы выполнения, если требуется ....`
-2. `Заполните здесь этапы выполнения, если требуется ....`
-3. `Заполните здесь этапы выполнения, если требуется ....`
-4. `Заполните здесь этапы выполнения, если требуется ....`
-5. `Заполните здесь этапы выполнения, если требуется ....`
-6. 
+1. ![Задание2-1](https://github.com/IthnHuitn/keep/blob/main/Задание2-1.jpg)
+2. ![Задание2-2](https://github.com/IthnHuitn/keep/blob/main/Задание2-2.jpg)
+3. ![Задание2-3](https://github.com/IthnHuitn/keep/blob/main/Задание2-3.jpg)
+4. ![Задание2-4](https://github.com/IthnHuitn/keep/blob/main/Задание2-4.jpg)
+5. # Bash script
+6. https://drive.google.com/file/d/1hFqEC4U9kIeNxcdudHK3h7kEH3fu_AUz/view?usp=sharing
+7. # Keepalived web1
+8. https://drive.google.com/file/d/1Qrd7mClMdJR1uPcWeLANXYmtdm_P1ecY/view?usp=sharing
+9. # Keepalived web2
+10. https://drive.google.com/file/d/1WIEX4wrbJM5nV_kmBMGk6pF_bvpEV7zO/view?usp=sharing
 
 ```
 Поле для вставки кода...
